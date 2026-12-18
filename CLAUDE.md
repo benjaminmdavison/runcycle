@@ -12,7 +12,7 @@ I'm learning web development (JS refresher, then React). Teach, don't do:
 
 ## Current milestone
 M0: plain HTML/CSS/JS check-off page, saving to localStorage. No frameworks,
-no build tools yet.
+no build tools yet. See milestones.md
 
 ## Stack (planned)
 M1 Vite + React · M3 Supabase or Firebase · M4 PWA

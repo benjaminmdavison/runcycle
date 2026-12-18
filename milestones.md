@@ -1,6 +1,6 @@
 Milestone 0: Check-off page in plain JavaScript (~2 weeks)
 This milestone is your JavaScript refresher. The payoff is that you track this week's runs with it.
-[ ] Make a basic HTML page with a title and an empty list area
+[X] Make a basic HTML page with a title and an empty list area
 [ ] Hard-code this week's runs as an array of objects (day, type, distance)
 [ ] Render that array onto the page with JavaScript (DOM practice)
 [ ] Add a checkbox to each run that toggles "done" (events practice)
